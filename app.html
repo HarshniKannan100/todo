@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO</title>
+    <link rel="stylesheet" href="app.css"/>
+    <script src="app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>TO-DO</h1>
+        <div id="sign-up">
+            <h1>Sign Up</h1>
+            <label for="username">Username:</label>
+            <input type="text" id="username" placeholder="Username">
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="Password">
+            <button id="sign-up-button" onclick="signUp()">Sign Up</button>
+            <p>Already have an account? 
+                <button id="switch-to-login" onclick="switchToLogin()">Login</button>
+            </p>
+        </div>
+        <div id="login" style="display: none;">
+            <h1>Login</h1>
+            <label for="login-username">Username:</label>
+            <input type="text" id="login-username" placeholder="Username">
+
+            <label for="login-password">Password:</label>
+            <input type="password" id="login-password" placeholder="Password">
+            <button id="login-button" onclick="login()">Login</button>
+            <p>Don't have an account? 
+                <button id="switch-to-sign-up" onclick="switchToSignUp()">Sign Up</button>
+            </p>
+        </div>
+
+        <div id="todo" style="display: none;">
+            <h1>My TO-DO List</h1>
+            <input type="text" id="task" placeholder="New Task">
+            <button id="add-task-button" onclick="addTask()">Add Task</button>
+            <h2>Tasks:</h2>
+            <ul id="task-list"></ul>
+            <br/>
+            <button id="logout-button" onclick="logout()">Logout</button>   
+        </div>
+    </div>
+</body>
+</html>
